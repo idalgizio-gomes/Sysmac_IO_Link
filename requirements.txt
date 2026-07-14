@@ -1,0 +1,8 @@
+# Python 3.12 (Windows). GUI + Factory I/O SDK (.NET) bridge.
+customtkinter>=6.0.0
+pythonnet>=3.0.3
+pillow>=10.0.0
+darkdetect>=0.8.0
+packaging>=23.0
+# Build only:
+# pyinstaller>=6.0

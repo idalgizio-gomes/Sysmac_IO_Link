@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# App data / local settings
+*.log
+.sysmac_io_link/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
